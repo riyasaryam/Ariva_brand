@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop Collection — ARIVA Girls' Wear</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <div class="section-eyebrow">ARIVA Collection</div>
+        <h1 id="shop-heading">All Girls' Wear</h1>
+        <p id="shop-subheading">
+          Filter by category, size, budget, or search by style — every piece crafted exclusively for girls and young women.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 32px;">
+      <div class="container">
+        <div class="shop-layout">
+          <!-- Sidebar Filters -->
+          <aside class="shop-sidebar" aria-label="Product filters">
+            <div class="filter-section">
+              <h3>Categories</h3>
+              <div id="sidebar-categories"></div>
+            </div>
+
+            <div class="filter-section">
+              <h3>Max Price</h3>
+              <input type="range" id="shop-price-slider" class="price-range-slider" min="1200" max="3000" step="100" value="3000" />
+              <div class="price-range-labels">
+                <span>₹1,200</span>
+                <strong id="shop-price-value">Up to ₹3,000</strong>
+              </div>
+            </div>
+
+            <div class="filter-section">
+              <h3>Size</h3>
+              <div class="sidebar-size-grid" id="sidebar-sizes">
+                <button type="button" class="sidebar-size-btn active" data-size="all">All</button>
+                <button type="button" class="sidebar-size-btn" data-size="XS">XS</button>
+                <button type="button" class="sidebar-size-btn" data-size="S">S</button>
+                <button type="button" class="sidebar-size-btn" data-size="M">M</button>
+                <button type="button" class="sidebar-size-btn" data-size="L">L</button>
+                <button type="button" class="sidebar-size-btn" data-size="XL">XL</button>
+              </div>
+            </div>
+
+            <div class="filter-section">
+              <h3>Collections</h3>
+              <label class="checkbox-row">
+                <input type="checkbox" id="filter-new" />
+                <span>New Arrivals Only</span>
+              </label>
+              <label class="checkbox-row">
+                <input type="checkbox" id="filter-bestseller" />
+                <span>Bestsellers Only</span>
+              </label>
+              <label class="checkbox-row">
+                <input type="checkbox" id="filter-sale" />
+                <span>On Sale / Special Offer</span>
+              </label>
+            </div>
+
+            <button type="button" class="btn btn-soft btn-sm btn-block" id="sidebar-reset-btn">
+              Reset All Filters
+            </button>
+          </aside>
+
+          <!-- Main Product Listing -->
+          <div>
+            <div class="shop-toolbar" style="margin-bottom: 16px;">
+              <div style="flex: 1; min-width: 220px;">
+                <input
+                  type="search"
+                  id="shop-search-input"
+                  class="input-control"
+                  style="width: 100%;"
+                  placeholder="Search dresses, linen, chikankari, denim, cardigan..."
+                  aria-label="Search products"
+                />
+              </div>
+              <div class="shop-controls-right">
+                <select id="shop-sort-select" class="select-control" aria-label="Sort products">
+                  <option value="featured">Sort: Featured</option>
+                  <option value="newest">Newest First</option>
+                  <option value="price-asc">Price: Low to High</option>
+                  <option value="price-desc">Price: High to Low</option>
+                  <option value="rating">Top Rated</option>
+                  <option value="discount">Biggest Discount</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="active-chips" id="active-filter-chips"></div>
+
+            <div class="results-bar">
+              <span id="results-count">Showing all styles</span>
+              <button type="button" class="remove-btn" id="reset-filters-btn" style="display: none;">Clear all</button>
+            </div>
+
+            <div class="shop-product-grid-3" id="shop-product-grid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recently Viewed (auto-hides if none yet) -->
+    <section class="section" id="shop-recent-section" style="display: none; border-top: 1px solid var(--border);">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">Pick Up Where You Left Off</div>
+            <h2 class="section-title">Recently Viewed</h2>
+          </div>
+        </div>
+        <div class="product-grid" id="shop-recent-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>

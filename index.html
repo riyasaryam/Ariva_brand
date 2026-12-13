@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ARIVA — Girls' & Women's Boutique Clothing</title>
+  <meta name="description" content="ARIVA is a girls-only clothing brand offering airy dresses, linen tops, co-ord sets, outerwear, and everyday ethnic fusion wear." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-card">
+          <div class="hero-content">
+            <div class="hero-eyebrow">Spring / Summer '26 • Girls' Only Edit</div>
+            <h1 class="hero-title">Soft silhouettes made for effortless days.</h1>
+            <p class="hero-subtitle">
+              Discover breathable cottons, flowy florals, cozy knits, and modern co-ords tailored exclusively for girls and young women.
+            </p>
+            <div class="hero-cta-group">
+              <a href="shop.html" class="btn btn-primary">Shop All 12 Styles</a>
+              <a href="shop.html?filter=new" class="btn btn-outline">New Arrivals</a>
+            </div>
+            <div class="hero-stats">
+              <div class="hero-stat">
+                <strong>100%</strong>
+                <span>Breathable Natural Fabrics</span>
+              </div>
+              <div class="hero-stat">
+                <strong>4.9 ★</strong>
+                <span>Loved by 2,500+ Girls</span>
+              </div>
+              <div class="hero-stat">
+                <strong>7 Days</strong>
+                <span>Free Size Exchanges</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-media">
+            <img src="images/hero.jpg" alt="ARIVA girls clothing collection in pastel cream and dusty rose linen dresses" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Service Trust Strip -->
+    <section class="trust-strip">
+      <div class="container">
+        <div class="trust-strip-grid">
+          <div class="trust-item">
+            <div class="trust-item-icon">✦</div>
+            <div>
+              <strong>Free Express Delivery</strong>
+              <span>On all orders above ₹1,999</span>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-item-icon">↺</div>
+            <div>
+              <strong>Easy 7-Day Returns</strong>
+              <span>Hassle-free exchanges & refunds</span>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-item-icon">✿</div>
+            <div>
+              <strong>Skin-Friendly Fabrics</strong>
+              <span>Pure cotton, flax linen & soft satin</span>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-item-icon">₹</div>
+            <div>
+              <strong>Cash on Delivery & UPI</strong>
+              <span>Flexible payment across India</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Shop by Category (6 Categories) -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">Curated Wardrobe</div>
+            <h2 class="section-title">Shop by Category</h2>
+          </div>
+          <a href="shop.html" class="section-link">Explore All Categories →</a>
+        </div>
+        <div class="category-grid-6" id="home-categories"></div>
+      </div>
+    </section>
+
+    <!-- 4. Tabbed Product Showcase -->
+    <section class="section" style="padding-top: 10px;">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">Curated For You</div>
+            <h2 class="section-title">Trending This Season</h2>
+          </div>
+          <div class="tabs-row" id="home-product-tabs" role="tablist" aria-label="Filter featured products">
+            <button type="button" class="tab-btn active" data-tab="featured">All Featured</button>
+            <button type="button" class="tab-btn" data-tab="new">New Arrivals</button>
+            <button type="button" class="tab-btn" data-tab="bestseller">Bestsellers</button>
+            <button type="button" class="tab-btn" data-tab="under2000">Under ₹2,000</button>
+          </div>
+        </div>
+        <div class="product-grid" id="home-featured-products"></div>
+        <div style="text-align: center; margin-top: 32px;">
+          <a href="shop.html" class="btn btn-outline">View Complete Collection →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Editorial Promo Offer Banner -->
+    <section class="section" style="padding-top: 12px;">
+      <div class="container">
+        <div class="promo-banner">
+          <div>
+            <div class="section-eyebrow">Limited Seasonal Treat</div>
+            <h2>Enjoy Flat 15% Off Your First ARIVA Wardrobe</h2>
+            <p>
+              Refresh your everyday dresses, breezy co-ords, and soft knits. Click to apply the code directly to your shopping bag.
+            </p>
+          </div>
+          <div class="promo-banner-actions">
+            <button type="button" class="coupon-pill" id="apply-welcome-code-btn">
+              <span>CODE: WELCOME15</span>
+              <span style="font-size:0.78rem; text-decoration:underline;">Apply Now</span>
+            </button>
+            <a href="shop.html" class="btn btn-primary">Shop The Edit</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Shop The Look (Complete Outfits) -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">Styled By ARIVA</div>
+            <h2 class="section-title">Shop Complete Looks</h2>
+          </div>
+          <a href="shop.html" class="section-link">Mix & Match All Pieces →</a>
+        </div>
+        <div class="looks-grid" id="home-looks-grid"></div>
+      </div>
+    </section>
+
+    <!-- 7. Customer Testimonials -->
+    <section class="section" style="background: var(--surface-tint); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">Verified Buyers</div>
+            <h2 class="section-title">What Girls Say About ARIVA</h2>
+          </div>
+          <span style="font-size: 0.92rem; color: var(--ink-muted);"><strong>4.9 / 5</strong> average across 500+ orders</span>
+        </div>
+        <div class="testimonials-grid" id="home-testimonials"></div>
+      </div>
+    </section>
+
+    <!-- 8. Community / Instagram Style Gallery -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">@ARIVAwear Community</div>
+            <h2 class="section-title">Spotted in ARIVA</h2>
+          </div>
+          <span style="font-size: 0.88rem; color: var(--ink-muted);">Tap any photo to Quick View & shop the piece</span>
+        </div>
+        <div class="social-grid" id="home-social-grid"></div>
+      </div>
+    </section>
+
+    <!-- 9. Brand Story Preview -->
+    <section class="section" id="about-ARIVA" style="padding-top: 10px;">
+      <div class="container">
+        <div class="story-banner">
+          <div>
+            <div class="section-eyebrow">The ARIVA Promise</div>
+            <h2 class="section-title">Designed exclusively for girls who love comfort with grace.</h2>
+            <p>
+              Every ARIVA piece begins with skin-friendly fabrics — combed cotton, European flax linen, and fluid satin — crafted into silhouettes that move with you from morning classes and workdays to sunset dinners.
+            </p>
+            <div style="display:flex; gap:12px; flex-wrap:wrap;">
+              <a href="about.html" class="btn btn-primary">Read Our Full Story</a>
+              <a href="shop.html" class="btn btn-outline">Browse Collection</a>
+            </div>
+          </div>
+          <div class="story-highlights">
+            <div class="story-pill">
+              <strong>Tailored Fits (XS–XL)</strong>
+              <span>True-to-size patterns tested on real body shapes.</span>
+            </div>
+            <div class="story-pill">
+              <strong>Free Delivery ₹1,999+</strong>
+              <span>Fast pan-India shipping right to your doorstep.</span>
+            </div>
+            <div class="story-pill">
+              <strong>Skin-Friendly Linings</strong>
+              <span>Zero-itch soft cotton linings on sheer fabrics.</span>
+            </div>
+            <div class="story-pill">
+              <strong>Small-Batch Drops</strong>
+              <span>Fresh seasonal colors made responsibly in small runs.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Quick FAQs Preview -->
+    <section class="section" style="padding-top: 10px;">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">Have Questions?</div>
+            <h2 class="section-title">Frequently Asked Questions</h2>
+          </div>
+          <a href="contact.html#faq" class="section-link">View All Help & Track Order →</a>
+        </div>
+        <div class="accordion-list" id="home-faq-list" style="background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-md); padding: 8px 24px;">
+          <div class="accordion-item open">
+            <button type="button" class="accordion-trigger">
+              <span>How fast does ARIVA deliver across India?</span>
+              <span>−</span>
+            </button>
+            <div class="accordion-content">
+              <p>Orders are packed within 24 hours and delivered in 3–5 business days across metro cities and 5–7 days pan-India. Shipping is FREE on orders above ₹1,999.</p>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger">
+              <span>Can I exchange a size if it doesn't fit?</span>
+              <span>+</span>
+            </button>
+            <div class="accordion-content">
+              <p>Yes! We offer free 7-day size exchanges and easy returns on all unworn garments with original tags. Reach out via our Contact page or use your Order ID.</p>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger">
+              <span>Is Cash on Delivery (COD) available?</span>
+              <span>+</span>
+            </button>
+            <div class="accordion-content">
+              <p>Absolutely — you can pay via Cash on Delivery, UPI (GPay / PhonePe / Paytm), or Card right at checkout.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. Newsletter -->
+    <section class="section" id="newsletter" style="padding-top: 10px;">
+      <div class="container">
+        <div class="newsletter-box">
+          <div class="section-eyebrow">ARIVA Club</div>
+          <h2>Get 15% off your first ARIVA order</h2>
+          <p>
+            Join our community for early access to limited pastel drops, styling notes, and members-only treats.
+          </p>
+          <form class="newsletter-form" id="newsletter-form">
+            <input type="email" id="newsletter-email" placeholder="Enter your email address" required />
+            <button type="submit" class="btn btn-accent">Join & Unlock</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact, Help & Track Order — ARIVA</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <div class="section-eyebrow">Customer Care</div>
+        <h1>Track Order, FAQs & Contact</h1>
+        <p>Check your ARIVA order status live, browse common questions, or message our styling & support team.</p>
+      </div>
+    </section>
+
+    <!-- Track Order Section -->
+    <section class="section" id="track-order">
+      <div class="container">
+        <div class="checkout-card">
+          <h2>Track Your ARIVA Order</h2>
+          <p style="color: var(--ink-muted); font-size: 0.92rem; margin-bottom: 16px;">
+            Enter your Order ID (e.g., <code>ARB-2026-1234</code>) or pick one of your recent orders below.
+          </p>
+
+          <form id="track-order-form" style="display:flex; gap:10px; flex-wrap:wrap; max-width:560px;">
+            <input type="text" id="track-order-input" class="input-control" style="flex:1; min-width:220px;" placeholder="Enter Order ID (ARB-2026-...)" />
+            <button type="submit" class="btn btn-primary btn-sm">Track Order</button>
+          </form>
+
+          <div id="recent-orders-pills" style="margin-top: 14px; display:flex; flex-wrap:wrap; gap:8px;"></div>
+          <div id="track-order-result" style="margin-top: 20px;"></div>
+        </div>
+
+        <!-- Contact Form + Studio Info -->
+        <div class="checkout-grid" style="padding: 12px 0 0;">
+          <div class="checkout-card">
+            <h2>Send Us a Message</h2>
+            <form id="contact-support-form" style="display:grid; gap:14px;">
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="c-name">Your Name *</label>
+                  <input type="text" id="c-name" placeholder="e.g., Ananya Sharma" required />
+                </div>
+                <div class="form-group">
+                  <label for="c-email">Email Address *</label>
+                  <input type="email" id="c-email" placeholder="you@example.com" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="c-topic">Topic</label>
+                <select id="c-topic">
+                  <option>Size & Fit Advice</option>
+                  <option>Order Status / Delivery</option>
+                  <option>Exchange or Return Request</option>
+                  <option>Bulk / Styling Inquiry</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="c-message">Message *</label>
+                <textarea id="c-message" rows="4" placeholder="How can our team help you today?" style="padding:11px 14px; border:1px solid var(--border-strong); border-radius:var(--radius-sm); background:var(--bg); resize:vertical;" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+          </div>
+
+          <aside class="checkout-card">
+            <h2>Studio & Support Details</h2>
+            <div style="display:grid; gap:14px; font-size:0.92rem; color:var(--ink-muted);">
+              <div>
+                <strong style="color:var(--ink); display:block;">Customer Care Email</strong>
+                <a href="mailto:hello@ARIVAwear.com" style="color:var(--accent-dark); text-decoration:underline;">hello@ARIVAwear.com</a>
+              </div>
+              <div>
+                <strong style="color:var(--ink); display:block;">Styling & WhatsApp Desk</strong>
+                <span>+91 98200 44120 (Mon–Sat, 10 AM – 7 PM IST)</span>
+              </div>
+              <div>
+                <strong style="color:var(--ink); display:block;">ARIVA Design Studio</strong>
+                <span>14 Pali Mala Road, Bandra West, Mumbai 400050</span>
+              </div>
+              <div style="padding:14px; background:var(--surface-tint); border-radius:var(--radius-sm); border:1px solid var(--border);">
+                <strong style="color:var(--ink); display:block; margin-bottom:4px;">Active Promo Codes</strong>
+                <span><code>ARIVA10</code> (10% Off) • <code>WELCOME15</code> (15% Off) • <code>FREESHIP</code> (Free Delivery)</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full FAQs -->
+    <section class="section" id="faq" style="padding-top: 8px;">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">Help Center</div>
+            <h2 class="section-title">Frequently Asked Questions</h2>
+          </div>
+        </div>
+        <div class="accordion-list" id="contact-faq-list" style="background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-md); padding: 8px 24px;">
+          <div class="accordion-item open">
+            <button type="button" class="accordion-trigger">
+              <span>What are the shipping charges and delivery timeline?</span>
+              <span>−</span>
+            </button>
+            <div class="accordion-content">
+              <p>Orders above ₹1,999 qualify for FREE express shipping. Orders below ₹1,999 have a flat ₹99 shipping fee (or use code FREESHIP). Delivery takes 3–5 business days across major cities.</p>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger">
+              <span>How do I pick my right ARIVA size?</span>
+              <span>+</span>
+            </button>
+            <div class="accordion-content">
+              <p>Click "Size Guide" on any product page to view exact bust, waist, and hip measurements in inches for sizes XS through XL. If you're between sizes, size up for a breezy drape.</p>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger">
+              <span>How do 7-day returns & size exchanges work?</span>
+              <span>+</span>
+            </button>
+            <div class="accordion-content">
+              <p>You can request a free size exchange or refund within 7 days of delivery as long as the garment is unworn with tags attached. Simply send us your Order ID using the form above.</p>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger">
+              <span>Which payment methods do you accept?</span>
+              <span>+</span>
+            </button>
+            <div class="accordion-content">
+              <p>We support Cash on Delivery (COD), UPI (GPay, PhonePe, Paytm), and Debit/Credit Cards at checkout.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

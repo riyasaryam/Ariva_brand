@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Details — ARIVA Girls' Wear</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <div class="container">
+      <nav class="breadcrumbs" id="product-breadcrumbs" aria-label="Breadcrumb"></nav>
+      <section class="product-detail-layout" id="product-detail-root"></section>
+    </div>
+
+    <!-- Customer Reviews & Write a Review -->
+    <section class="section" id="reviews-section" style="background: var(--surface-tint); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">Real Feedback</div>
+            <h2 class="section-title">Customer Reviews</h2>
+          </div>
+          <span id="review-summary-text" style="font-size: 0.92rem; color: var(--ink-muted);"></span>
+        </div>
+
+        <div class="reviews-layout">
+          <div id="product-reviews-list"></div>
+
+          <div class="review-form-card">
+            <h3>Write a Review</h3>
+            <form id="product-review-form" style="display:grid; gap:12px;">
+              <div class="form-group">
+                <label for="rev-name">Your Name *</label>
+                <input type="text" id="rev-name" placeholder="e.g., Riya S." required />
+              </div>
+              <div class="form-group">
+                <label for="rev-city">City</label>
+                <input type="text" id="rev-city" placeholder="e.g., Mumbai" />
+              </div>
+              <div class="form-group">
+                <label for="rev-rating">Rating *</label>
+                <select id="rev-rating">
+                  <option value="5">★★★★★ (5 — Loved it!)</option>
+                  <option value="4">★★★★☆ (4 — Very Good)</option>
+                  <option value="3">★★★☆☆ (3 — Good)</option>
+                  <option value="2">★★☆☆☆ (2 — Fair)</option>
+                  <option value="1">★☆☆☆☆ (1 — Needs Work)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="rev-text">Your Review *</label>
+                <textarea id="rev-text" rows="3" placeholder="Tell other girls about the fabric, fit, and look..." style="padding:11px 14px; border:1px solid var(--border-strong); border-radius:var(--radius-sm); background:var(--bg); resize:vertical;" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-sm">Submit Review</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Related Products -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">Complete The Look</div>
+            <h2 class="section-title">You May Also Like</h2>
+          </div>
+          <a href="shop.html" class="section-link">View All Styles →</a>
+        </div>
+        <div class="product-grid" id="related-products"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Size Guide Modal -->
+  <div class="modal-backdrop" id="size-guide-modal" role="dialog" aria-modal="true" aria-labelledby="size-guide-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="size-guide-title">ARIVA Girls' Size Guide</h3>
+        <button type="button" class="icon-btn" id="close-size-guide" aria-label="Close size guide">✕</button>
+      </div>
+      <p style="font-size: 0.88rem; color: var(--ink-muted);">
+        All measurements are in inches. If you are between sizes, we recommend sizing up for a relaxed drape.
+      </p>
+      <table class="size-table">
+        <thead>
+          <tr>
+            <th>Size</th>
+            <th>Bust (in)</th>
+            <th>Waist (in)</th>
+            <th>Hip (in)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>XS</strong></td><td>31–32</td><td>24–25</td><td>34–35</td></tr>
+          <tr><td><strong>S</strong></td><td>33–34</td><td>26–27</td><td>36–37</td></tr>
+          <tr><td><strong>M</strong></td><td>35–36</td><td>28–29</td><td>38–39</td></tr>
+          <tr><td><strong>L</strong></td><td>37–39</td><td>30–32</td><td>40–42</td></tr>
+          <tr><td><strong>XL</strong></td><td>40–42</td><td>33–35</td><td>43–45</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Image Lightbox Modal -->
+  <div class="modal-backdrop" id="lightbox-modal" role="dialog" aria-modal="true" aria-label="Zoomed product photo">
+    <div class="modal-card" style="padding: 16px; width: min(620px, 94vw); text-align:center;">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+        <strong id="lightbox-caption" style="font-size:0.9rem;"></strong>
+        <button type="button" class="icon-btn" id="close-lightbox" aria-label="Close zoomed view">✕</button>
+      </div>
+      <img id="lightbox-img" src="" alt="Product zoomed photo" style="width:100%; max-height:76vh; object-fit:contain; border-radius:var(--radius-sm);" />
+    </div>
+  </div>
+
+  <div id="site-footer"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/product.js"></script>
+</body>
+</html>
